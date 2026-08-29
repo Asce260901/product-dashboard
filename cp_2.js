@@ -1,7 +1,7 @@
 // Stores all products from the API and tracks how many are shown
 let allProducts = [];
 let currentIndex = 0;
-const PAGE_SIZE = 5;
+const PAGE_SIZE = 4;
 
 function fetchProductsThen() {
     fetch('https://www.course-api.com/javascript-store-products')
